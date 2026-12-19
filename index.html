@@ -1,62 +1,131 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Money Radius</title>
-<style>
-  :root {
-    color-scheme: light;
-    --bg: #fbfaf8;
-    --ink: #1c1b1a;
-    --muted: #6b6560;
-    --accent: #2f6b4f;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    padding: 24px;
-  }
-  main {
-    max-width: 480px;
-    text-align: center;
-  }
-  h1 {
-    font-size: 1.75rem;
-    margin: 0 0 12px;
-    letter-spacing: -0.02em;
-  }
-  p {
-    color: var(--muted);
-    line-height: 1.5;
-    margin: 0 0 8px;
-  }
-  .mark {
-    display: inline-block;
-    width: 40px;
-    height: 40px;
-    border-radius: 10px;
-    background: var(--accent);
-    margin-bottom: 20px;
-  }
-  a {
-    color: var(--accent);
-  }
-</style>
+<title>Money Radius: budget planner for Android</title>
+<meta name="description" content="A simple, practical way to budget, plan, and reach your goals. Money Radius is a budget planner for Android, built around your payday.">
+<link rel="canonical" href="https://maeros.co.uk/">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maeros.co.uk/">
+<meta property="og:title" content="Money Radius">
+<meta property="og:description" content="A simple, practical way to budget, plan, and reach your goals.">
+<meta property="og:image" content="https://maeros.co.uk/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-<main>
-  <span class="mark" aria-hidden="true"></span>
-  <h1>Money Radius</h1>
-  <p>A simple, practical way to budget, plan, and reach your goals.</p>
-  <p>The full site is on its way. In the meantime, get in touch at <a href="mailto:jon@maeros.co.uk">jon@maeros.co.uk</a>.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-google-playstore" viewBox="0 0 512 512"><path fill="currentColor" d="M48 59.49v393a4.33 4.33 0 007.37 3.07L260 256 55.37 56.42A4.33 4.33 0 0048 59.49zM345.8 174L89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06l201.13 192.32zM84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338l-60.61-57.95zM449.38 231l-71.65-39.46L310.36 256l67.37 64.43L449.38 281c19.49-10.77 19.49-39.23 0-50z"/></symbol>
+  <symbol id="home-outline" viewBox="0 0 512 512"><path d="M80 212v236a16 16 0 0016 16h96V328a24 24 0 0124-24h80a24 24 0 0124 24v136h96a16 16 0 0016-16V212" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><path d="M480 256L266.89 52c-5-5.28-16.69-5.34-21.78 0L32 256M400 179V64h-48v69" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+  <symbol id="trending-down-outline" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M352 368h112V256"/><path d="M48 144l121.37 121.37a32 32 0 0045.26 0l50.74-50.74a32 32 0 0145.26 0L448 352" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+  <symbol id="briefcase-outline" viewBox="0 0 512 512"><rect x="32" y="128" width="448" height="320" rx="48" ry="48" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"/><path d="M144 128V96a32 32 0 0132-32h160a32 32 0 0132 32v32M480 240H32M320 240v24a8 8 0 01-8 8H200a8 8 0 01-8-8v-24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+  <symbol id="receipt-outline" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32" d="M160 336V48l32 16 32-16 31.94 16 32.37-16L320 64l31.79-16 31.93 16L416 48l32.01 16L480 48v224"/><path d="M480 272v112a80 80 0 01-80 80h0a80 80 0 01-80-80v-48H48a15.86 15.86 0 00-16 16c0 64 6.74 112 80 112h288" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M224 144h192M288 224h128"/></symbol>
+  <symbol id="card-outline" viewBox="0 0 512 512"><rect x="48" y="96" width="416" height="320" rx="56" ry="56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="60" d="M48 192h416M128 300h48v20h-48z"/></symbol>
+  <symbol id="flag-outline" viewBox="0 0 512 512"><path d="M80 464V68.14a8 8 0 014-6.9C91.81 56.66 112.92 48 160 48c64 0 145 48 192 48a199.53 199.53 0 0077.23-15.77 2 2 0 012.77 1.85v219.36a4 4 0 01-2.39 3.65C421.37 308.7 392.33 320 352 320c-48 0-128-32-192-32s-80 16-80 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="32"/></symbol>
+  <symbol id="shield-checkmark-outline" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M336 176L225.2 304 176 255.8"/><path d="M463.1 112.37C373.68 96.33 336.71 84.45 256 48c-80.71 36.45-117.68 48.33-207.1 64.37C32.7 369.13 240.58 457.79 256 464c15.42-6.21 223.3-94.87 207.1-351.63z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+  <symbol id="stats-chart-outline" viewBox="0 0 512 512"><rect x="64" y="320" width="48" height="160" rx="8" ry="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><rect x="288" y="224" width="48" height="256" rx="8" ry="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><rect x="400" y="112" width="48" height="368" rx="8" ry="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/><rect x="176" y="32" width="48" height="448" rx="8" ry="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+  <symbol id="trending-up-outline" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M352 144h112v112"/><path d="M48 368l121.37-121.37a32 32 0 0145.26 0l50.74 50.74a32 32 0 0045.26 0L448 160" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap site-head">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="" width="40" height="40">Money Radius</a>
+  <a class="button button-small" href="https://play.google.com/store/apps/details?id=com.maerosltd.maeros">Get the app</a>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <h1>A simple, practical way to budget, plan, and reach your goals.</h1>
+      <p class="muted">Money Radius is a budget planner built around your payday, not the calendar. Add what comes in and what goes out, then decide what the rest is for.</p>
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.maerosltd.maeros"><svg class="icon" aria-hidden="true"><use href="#logo-google-playstore"/></svg>Get it on Google Play</a>
+    </div>
+    <div class="phone"><img src="/assets/screen-overview.png" width="612" height="1270" alt="The Overview screen, showing £3,500 income, £1,941 of commitments and £1,559 left for goals each month."></div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><h2>Set up your budget in three steps</h2></div>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><div><h3>Add your income</h3><p class="muted">Enter your take-home pay and how often you’re paid: weekly, fortnightly, monthly or your own schedule.</p></div></li>
+      <li><span class="num" aria-hidden="true">2</span><div><h3>Add your expenses</h3><p class="muted">Start from a template of common bills, or build your own list from scratch.</p></div></li>
+      <li><span class="num" aria-hidden="true">3</span><div><h3>Set your goals</h3><p class="muted">Choose what you’re working towards, then share out what’s left. You can skip this and come back later.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="wrap features" aria-label="What you can see in the app">
+    <article class="feature">
+      <div class="feature-copy">
+        <h2>See where your money goes</h2>
+        <p class="muted">Your bills and regular costs are grouped into categories such as household and travel, with a total for each. It’s easy to see which ones take up the most.</p>
+      </div>
+      <div class="phone"><img src="/assets/screen-budget.png" width="612" height="1270" loading="lazy" alt="The Budget screen, listing household costs such as mortgage or rent, council tax and energy."></div>
+    </article>
+    <article class="feature">
+      <div class="feature-copy">
+        <h2>Know what you have left</h2>
+        <p class="muted">Money Radius takes your commitments away from your income and shows what remains, as an amount and as a share of your pay.</p>
+      </div>
+      <div class="phone"><img src="/assets/screen-available.png" width="612" height="1270" loading="lazy" alt="A budget summary showing £1,559 available for goals, 45% of monthly income."></div>
+    </article>
+    <article class="feature">
+      <div class="feature-copy">
+        <h2>Give your goals a target and a date</h2>
+        <p class="muted">Build an emergency fund, pay off debt or create a goal of your own. If your plan won’t get you there in time, the app tells you, so you can change the amount or the date.</p>
+      </div>
+      <div class="phone"><img src="/assets/screen-goals.png" width="612" height="1270" loading="lazy" alt="The Goals screen, with an emergency fund goal showing its target date and monthly amount."></div>
+    </article>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head">
+      <h2>Ten calculators for bigger decisions</h2>
+      <p class="muted">Work through the numbers before you commit to them.</p>
+    </div>
+    <ul class="calcs">
+      <li><svg class="icon c-accent" aria-hidden="true"><use href="#home-outline"/></svg><div><strong>Mortgage</strong><span class="muted">Monthly repayments and total interest</span></div></li>
+      <li><svg class="icon c-success" aria-hidden="true"><use href="#trending-down-outline"/></svg><div><strong>Overpayment</strong><span class="muted">Time and interest you could save</span></div></li>
+      <li><svg class="icon c-accent" aria-hidden="true"><use href="#briefcase-outline"/></svg><div><strong>Salary and take-home</strong><span class="muted">Your estimated monthly pay</span></div></li>
+      <li><svg class="icon c-warning" aria-hidden="true"><use href="#receipt-outline"/></svg><div><strong>Stamp duty</strong><span class="muted">The estimated tax on a property purchase</span></div></li>
+      <li><svg class="icon c-error" aria-hidden="true"><use href="#card-outline"/></svg><div><strong>Loan</strong><span class="muted">Repayments, interest and total cost</span></div></li>
+      <li><svg class="icon c-info" aria-hidden="true"><use href="#trending-down-outline"/></svg><div><strong>Debt repayment</strong><span class="muted">When you could be debt-free</span></div></li>
+      <li><svg class="icon c-error" aria-hidden="true"><use href="#flag-outline"/></svg><div><strong>Savings goal</strong><span class="muted">How much to save each month</span></div></li>
+      <li><svg class="icon c-success" aria-hidden="true"><use href="#shield-checkmark-outline"/></svg><div><strong>Emergency fund</strong><span class="muted">A suggested cash buffer</span></div></li>
+      <li><svg class="icon c-info" aria-hidden="true"><use href="#stats-chart-outline"/></svg><div><strong>Compound interest</strong><span class="muted">How savings could grow over time</span></div></li>
+      <li><svg class="icon c-warning" aria-hidden="true"><use href="#trending-up-outline"/></svg><div><strong>Investment growth</strong><span class="muted">A projection based on figures you choose</span></div></li>
+    </ul>
+    <p class="caption">Results are estimates to help you plan. They aren’t financial advice.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><h2>Good to know before you download</h2></div>
+    <dl class="facts">
+      <div><dt>You enter the figures</dt><dd>Money Radius doesn’t connect to your bank or import your transactions. It works from the income and costs you add.</dd></div>
+      <div><dt>You’ll need an account</dt><dd>Your budget is saved to it, so it’s there when you sign back in or change phones. You can delete your account in Settings.</dd></div>
+      <div><dt>The app shows ads</dt><dd>Your income, expenses and goals are never shared with advertisers.</dd></div>
+      <div><dt>It’s a planning tool</dt><dd>It helps you organise your own money. It doesn’t give regulated financial advice.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap closing">
+    <h2>Make a plan for your next payday</h2>
+    <a class="button" href="https://play.google.com/store/apps/details?id=com.maerosltd.maeros"><svg class="icon" aria-hidden="true"><use href="#logo-google-playstore"/></svg>Get it on Google Play</a>
+  </section>
 </main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="muted">© 2026 Maeros Ltd</p>
+    <a href="/privacy/">Privacy policy</a>
+    <a href="mailto:jon@maeros.co.uk">jon@maeros.co.uk</a>
+  </div>
+</footer>
 </body>
 </html>
